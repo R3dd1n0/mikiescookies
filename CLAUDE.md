@@ -104,8 +104,8 @@ Para adicionar uma embalagem: incluir no `embalagens[]` (front) e no `EMBALAGENS
 | Retirada | Grátis |
 
 ## Chave Pix e contatos
-- Pix: `mikiescookies@gmail.com`
-- WhatsApp da loja: `5585997954846`
+- Pix: `+5585999226322` (telefone da Mariana)
+- WhatsApp da loja: `5585999226322`
 - Site: `https://mikies.com.br/` (GitHub Pages com domínio custom; CNAME no repo)
 
 ## Comandos do bot Telegram

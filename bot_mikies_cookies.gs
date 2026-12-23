@@ -279,7 +279,7 @@ const EMBALAGENS = [
 const SABORES_LISTA = ['Chocolate ao Leite', 'Ninho', 'Red Velvet', 'Black', 'Morango', 'Matcha'];
 
 // Contatos exibidos nos templates de imagem (Slides). Fonte única — evita Pix/site desatualizados.
-const PIX_KEY      = 'mikiescookies@gmail.com';
+const PIX_KEY      = '+5585999226322';
 const SITE_DISPLAY = 'mikies.com.br';
 
 // Mapa de colunas da aba "Pedidos" (1-indexado). Linha de dados começa em 4.
